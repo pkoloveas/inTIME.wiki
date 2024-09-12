@@ -1,10 +1,10 @@
 # Contents
 
-1. [**Focused Crawls**](1.-Focused-Crawls)
-2. [**In-Depth Crawls**](2.-Indepth-Crawls)
-3. [**Dark Web Crawls**](3.-Dark-Web-Crawls)
-4. [**Configuration of Parsers**](4.-Configuration-of-Parsers)
-5. [**Configuration of MongoDB**](5.-Configuration-of-MongoDB)
-6. [**Configuration of the Content Ranking component**](6.-Configuration-of-the-Content-Ranking-component)
-7. [**Configuration of the Named Entity Recognition component**](7.-Configuration-of-the-Named-Entity-Recognition-component)
-8. [**REST API Reference**](REST-API-Reference)
+1. [**Focused Crawls**](https://github.com/pkoloveas/inTIME/wiki/1.-Focused-Crawls)
+2. [**In-Depth Crawls**](https://github.com/pkoloveas/inTIME/wiki/2.-Indepth-Crawls)
+3. [**Dark Web Crawls**](https://github.com/pkoloveas/inTIME/wiki/3.-Dark-Web-Crawls)
+4. [**Configuration of Parsers**](https://github.com/pkoloveas/inTIME/wiki/4.-Configuration-of-Parsers)
+5. [**Configuration of MongoDB**](https://github.com/pkoloveas/inTIME/wiki/5.-Configuration-of-MongoDB)
+6. [**Configuration of the Content Ranking component**](https://github.com/pkoloveas/inTIME/wiki/6.-Configuration-of-the-Content-Ranking-component)
+7. [**Configuration of the Named Entity Recognition component**](https://github.com/pkoloveas/inTIME/wiki/7.-Configuration-of-the-Named-Entity-Recognition-component)
+8. [**REST API Reference**](https://github.com/pkoloveas/inTIME/wiki/REST-API-Reference)
