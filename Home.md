@@ -1,7 +1,7 @@
 # Contents
 
 1. [**Focused Crawls**](https://github.com/pkoloveas/inTIME/wiki/1.-Focused-Crawls)
-2. [**In-Depth Crawls**](https://github.com/pkoloveas/inTIME/wiki/2.-Indepth-Crawls)
+2. [**In-Depth Crawls**](https://github.com/pkoloveas/inTIME/wiki/2.-In%E2%80%90Depth-Crawls)
 3. [**Dark Web Crawls**](https://github.com/pkoloveas/inTIME/wiki/3.-Dark-Web-Crawls)
 4. [**Configuration of Parsers**](https://github.com/pkoloveas/inTIME/wiki/4.-Configuration-of-Parsers)
 5. [**Configuration of MongoDB**](https://github.com/pkoloveas/inTIME/wiki/5.-Configuration-of-MongoDB)
