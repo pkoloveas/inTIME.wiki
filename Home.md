@@ -1,4 +1,4 @@
-# Contents:
+# Contents
 
 1. [**Focused Crawls**](1.-Focused-Crawls)
 2. [**In-Depth Crawls**](2.-Indepth-Crawls)
